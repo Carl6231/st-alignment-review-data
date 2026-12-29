@@ -1,0 +1,2320 @@
+{
+  "n_total": 130,
+  "n_methods_modules": 122,
+  "n_workflows": 8,
+  "cohorts_130": {
+    "I-A": 85,
+    "II-B": 9,
+    "II-A": 23,
+    "I-B": 5,
+    "I-W": 8
+  },
+  "c1_130": 98,
+  "c2_130": 32,
+  "c1_pr": 77,
+  "c2_pr": 15,
+  "c1_pp": 21,
+  "c2_pp": 17,
+  "n_pr": 92,
+  "n_pp": 38,
+  "tasks_130": {
+    "Geometric registration": 71,
+    "Cross-acquisition correspondence": 15,
+    "Temporal coupling": 7,
+    "3D or missing-section reconstruction": 37
+  },
+  "roles_130": {
+    "Fits a coordinate transform": 63,
+    "Matches measured locations": 15,
+    "Links measured stages": 7,
+    "Predicts in a supplied spatial frame": 22,
+    "Generates intervening tissue or positions": 10,
+    "Registers sections during volume construction": 5,
+    "Combines registration steps in a workflow": 8
+  },
+  "principles_130": {
+    "Optimal transport": 26,
+    "Point-set registration": 15,
+    "Embedding matching": 13,
+    "Image registration": 35,
+    "Gaussian processes": 5,
+    "3D graph models": 11,
+    "Neural fields & generative models": 25
+  },
+  "figure3_families": {
+    "3D graph models": {
+      "Profiles and mixtures": 3,
+      "Graph and alignment": 3,
+      "Linked domains": 5
+    },
+    "Embedding matching": {
+      "Rigid fit": 8,
+      "Direct matches": 4,
+      "Elastic fit": 1
+    },
+    "Gaussian processes": {
+      "Spatial priors": 5
+    },
+    "Image registration": {
+      "Deformation fields": 7,
+      "Image features": 6,
+      "Learned alignment": 5,
+      "Multimodal mapping": 4,
+      "Histology and atlases": 5,
+      "Registration chains": 8
+    },
+    "Neural fields & generative models": {
+      "Virtual sections": 7,
+      "Neural fields": 5,
+      "Diffusion and flow": 7,
+      "Morphology-guided": 6
+    },
+    "Optimal transport": {
+      "Spatial coupling": 9,
+      "Transport on features and graphs": 10,
+      "Time and synthesis": 7
+    },
+    "Point-set registration": {
+      "Landmark fits": 6,
+      "Non-rigid point sets": 5,
+      "Feature-based fits": 2,
+      "Topology and pairs": 2
+    }
+  },
+  "coding_depth_130": {
+    "Full text / code available": 101,
+    "Limited primary material / code available": 4,
+    "Preprint used for journal or proceedings entry / code available": 9,
+    "Limited primary material / no inspectable code": 2,
+    "Full text / no inspectable code": 11,
+    "Preprint used for journal or proceedings entry / no inspectable code": 2,
+    "Limited access, preprint consulted / code available": 1
+  },
+  "name_provenance_130": {
+    "Author-defined (text/code)": 54,
+    "Author-defined (title)": 71,
+    "Review-assigned": 5
+  },
+  "pub_status_130": {
+    "Journal article": 85,
+    "Conference paper": 7,
+    "Preprint": 38
+  },
+  "years_130": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 3,
+    "2023": 15,
+    "2024": 10,
+    "2025": 36,
+    "2026": 63
+  },
+  "first_online_years_130": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 3,
+    "2023": 15,
+    "2024": 11,
+    "2025": 37,
+    "2026": 61
+  },
+  "y2025_2026_130": 99,
+  "languages_130": {
+    "Python": 106,
+    "Java": 3,
+    "R": 4,
+    "None/Unknown": 15,
+    "C": 1,
+    "MATLAB": 1
+  },
+  "install_130": {
+    "pip/conda": 33,
+    "Source": 35,
+    "Scripts": 47,
+    "None found": 12,
+    "Empty repo": 3
+  },
+  "usable_code_130": 115,
+  "repo_urls_130": 118,
+  "github_stars_audited": {
+    "n": 77,
+    "median": 6,
+    "lt20": 50,
+    "lt20_pct": 65
+  },
+  "transforms_130": {
+    "Rigid": 21,
+    "Non-rigid": 50,
+    "Correspondence": 20,
+    "Affine/similarity": 6,
+    "None (Cohort II)": 32,
+    "Not stated": 1
+  },
+  "table1_transforms": {
+    "3D or missing-section reconstruction | I-A": {
+      "Non-rigid": 3,
+      "Not stated": 1,
+      "Rigid": 1
+    },
+    "3D or missing-section reconstruction | II-A": {
+      "None (Cohort II)": 23
+    },
+    "3D or missing-section reconstruction | II-B": {
+      "None (Cohort II)": 9
+    },
+    "Cross-acquisition correspondence | I-A": {
+      "Correspondence": 15
+    },
+    "Geometric registration | I-A": {
+      "Rigid": 18,
+      "Non-rigid": 35,
+      "Affine/similarity": 5
+    },
+    "Geometric registration | I-B": {
+      "Non-rigid": 4,
+      "Affine/similarity": 1
+    },
+    "Geometric registration | I-W": {
+      "Non-rigid": 8
+    },
+    "Temporal coupling | I-A": {
+      "Correspondence": 5,
+      "Rigid": 2
+    }
+  },
+  "reliability_130": {
+    "None": 114,
+    "Incidental": 6,
+    "Cell score": 4,
+    "Controls + QC": 1,
+    "Systematic": 1,
+    "Pair flag/error": 4
+  },
+  "reliability_c1": {
+    "None": 82,
+    "Incidental": 6,
+    "Cell score": 4,
+    "Controls + QC": 1,
+    "Systematic": 1,
+    "Pair flag/error": 4
+  },
+  "reliability_c2": {
+    "None": 32
+  },
+  "reliability_c1_99": {
+    "None": 82,
+    "Incidental": 6,
+    "Cell score": 4,
+    "Controls + QC": 1,
+    "Systematic": 1,
+    "Pair flag/error": 4
+  },
+  "reliability_c2_31": {
+    "None": 32
+  },
+  "designed_rel_130": 10,
+  "incidental_rel_130": 6,
+  "none_rel_130": 114,
+  "structure_130": {
+    "Required (stated)": 37,
+    "Required (implicit)": 77,
+    "Not stated": 11,
+    "Not required": 5
+  },
+  "c1_structure": {
+    "Required (stated)": 33,
+    "Required (implicit)": 50,
+    "Not stated": 10,
+    "Not required": 5
+  },
+  "c2_structure": {
+    "Required (implicit)": 27,
+    "Required (stated)": 4,
+    "Not stated": 1
+  },
+  "c1_structure_99": {
+    "Required (stated)": 33,
+    "Required (implicit)": 50,
+    "Not stated": 10,
+    "Not required": 5
+  },
+  "c2_structure_31": {
+    "Required (implicit)": 27,
+    "Required (stated)": 4,
+    "Not stated": 1
+  },
+  "c1_overlap": {
+    "Full (assumed)": 15,
+    "Partial (user-set)": 2,
+    "Not stated": 37,
+    "Partial (auto)": 33,
+    "NA": 11
+  },
+  "c1_overlap_99": {
+    "Full (assumed)": 15,
+    "Partial (user-set)": 2,
+    "Not stated": 37,
+    "Partial (auto)": 33,
+    "NA": 11
+  },
+  "c1_pose": {
+    "Insensitive": 53,
+    "Needs pre-align": 43,
+    "Unclear": 2
+  },
+  "c1_pose_99": {
+    "Insensitive": 53,
+    "Needs pre-align": 43,
+    "Unclear": 2
+  },
+  "c1_pose_ev": {
+    "Insensitive | Author documentation": 10,
+    "Insensitive | Author test": 17,
+    "Insensitive | Review inference": 16,
+    "Insensitive | Source code": 10,
+    "Needs pre-align | Author documentation": 19,
+    "Needs pre-align | Review inference": 4,
+    "Needs pre-align | Source code": 20,
+    "Unclear | Not recorded": 2
+  },
+  "c1_pose_ev_99": {
+    "Insensitive | Author documentation": 10,
+    "Insensitive | Author test": 17,
+    "Insensitive | Review inference": 16,
+    "Insensitive | Source code": 10,
+    "Needs pre-align | Author documentation": 19,
+    "Needs pre-align | Review inference": 4,
+    "Needs pre-align | Source code": 20,
+    "Unclear | Not recorded": 2
+  },
+  "c1_pose_by_principle": {
+    "3D graph models": {
+      "n": 3,
+      "needs_pre": 3,
+      "insensitive": 0,
+      "unclear": 0
+    },
+    "Embedding matching": {
+      "n": 13,
+      "needs_pre": 6,
+      "insensitive": 7,
+      "unclear": 0
+    },
+    "Gaussian processes": {
+      "n": 4,
+      "needs_pre": 2,
+      "insensitive": 2,
+      "unclear": 0
+    },
+    "Image registration": {
+      "n": 35,
+      "needs_pre": 23,
+      "insensitive": 11,
+      "unclear": 1
+    },
+    "Neural fields & generative models": {
+      "n": 3,
+      "needs_pre": 1,
+      "insensitive": 1,
+      "unclear": 1
+    },
+    "Optimal transport": {
+      "n": 25,
+      "needs_pre": 3,
+      "insensitive": 22,
+      "unclear": 0
+    },
+    "Point-set registration": {
+      "n": 15,
+      "needs_pre": 5,
+      "insensitive": 10,
+      "unclear": 0
+    }
+  },
+  "c1_pose_by_principle_99": {
+    "3D graph models": {
+      "n": 3,
+      "needs_pre": 3,
+      "insensitive": 0,
+      "unclear": 0
+    },
+    "Embedding matching": {
+      "n": 13,
+      "needs_pre": 6,
+      "insensitive": 7,
+      "unclear": 0
+    },
+    "Gaussian processes": {
+      "n": 4,
+      "needs_pre": 2,
+      "insensitive": 2,
+      "unclear": 0
+    },
+    "Image registration": {
+      "n": 35,
+      "needs_pre": 23,
+      "insensitive": 11,
+      "unclear": 1
+    },
+    "Neural fields & generative models": {
+      "n": 3,
+      "needs_pre": 1,
+      "insensitive": 1,
+      "unclear": 1
+    },
+    "Optimal transport": {
+      "n": 25,
+      "needs_pre": 3,
+      "insensitive": 22,
+      "unclear": 0
+    },
+    "Point-set registration": {
+      "n": 15,
+      "needs_pre": 5,
+      "insensitive": 10,
+      "unclear": 0
+    }
+  },
+  "c1_batch": {
+    "Not handled": 27,
+    "In model": 31,
+    "Pre-proc.": 9,
+    "No expr.": 31
+  },
+  "c1_batch_99": {
+    "Not handled": 27,
+    "In model": 31,
+    "Pre-proc.": 9,
+    "No expr.": 31
+  },
+  "c1_xplat_batch": {
+    "Not handled": 9,
+    "In model": 18,
+    "Pre-proc.": 7,
+    "No expr.": 29
+  },
+  "c1_xplat_batch_99": {
+    "Not handled": 9,
+    "In model": 18,
+    "Pre-proc.": 7,
+    "No expr.": 29
+  },
+  "c2_batch": {
+    "In model": 15,
+    "Not handled": 15,
+    "Pre-proc.": 2
+  },
+  "c2_batch_31": {
+    "In model": 15,
+    "Not handled": 15,
+    "Pre-proc.": 2
+  },
+  "limitations_130": {
+    "Yes": 94,
+    "No": 36
+  },
+  "c1_eval_truth": {
+    "Known answer": 53,
+    "Surrogate": 36,
+    "None": 9
+  },
+  "c2_eval_truth": {
+    "Surrogate": 8,
+    "Known answer": 24
+  },
+  "c1_pose_pert": 42,
+  "c1_pose_pert_99": 42,
+  "c2_upstream_pose_pert": 1,
+  "c2_upstream_pose_pert_31": 1,
+  "c2_slice_dropout": 20,
+  "c2_slice_dropout_31": 20,
+  "dlpfc_130": {
+    "total": 52,
+    "c1": 38,
+    "c2": 14
+  },
+  "datasets_130": [
+    {
+      "label": "Visium (non-DLPFC tissues)",
+      "total": 63,
+      "pct": 48,
+      "c1": 47,
+      "c2": 16
+    },
+    {
+      "label": "MERFISH / MERSCOPE (mouse brain / organs)",
+      "total": 53,
+      "pct": 41,
+      "c1": 36,
+      "c2": 17
+    },
+    {
+      "label": "Simulated / synthetic datasets",
+      "total": 40,
+      "pct": 31,
+      "c1": 34,
+      "c2": 6
+    },
+    {
+      "label": "10x Xenium",
+      "total": 38,
+      "pct": 29,
+      "c1": 34,
+      "c2": 4
+    },
+    {
+      "label": "Mouse embryo (MOSTA / Stereo-seq / seqFISH)",
+      "total": 36,
+      "pct": 28,
+      "c1": 30,
+      "c2": 6
+    },
+    {
+      "label": "STARmap / STARmap PLUS",
+      "total": 20,
+      "pct": 15,
+      "c1": 14,
+      "c2": 6
+    },
+    {
+      "label": "Slide-seq / Slide-seqV2",
+      "total": 20,
+      "pct": 15,
+      "c1": 13,
+      "c2": 7
+    },
+    {
+      "label": "Allen Brain CCF atlas",
+      "total": 14,
+      "pct": 11,
+      "c1": 12,
+      "c2": 2
+    },
+    {
+      "label": "Drosophila embryo",
+      "total": 11,
+      "pct": 8,
+      "c1": 7,
+      "c2": 4
+    }
+  ],
+  "pooled_by_period": {
+    "2019-2024": {
+      "n": 31,
+      "known_answer": 17
+    },
+    "2025": {
+      "n": 36,
+      "known_answer": 18
+    },
+    "2026": {
+      "n": 63,
+      "known_answer": 42
+    }
+  },
+  "c1_by_period": {
+    "2019-2024": {
+      "n": 27,
+      "known_answer": 16,
+      "perturbation": 14,
+      "annot": 14,
+      "designed_rel": 3
+    },
+    "2025": {
+      "n": 27,
+      "known_answer": 10,
+      "perturbation": 7,
+      "annot": 18,
+      "designed_rel": 1
+    },
+    "2026": {
+      "n": 44,
+      "known_answer": 27,
+      "perturbation": 21,
+      "annot": 28,
+      "designed_rel": 6
+    }
+  },
+  "c2_by_period": {
+    "2019-2024": {
+      "n": 4,
+      "known_answer": 1,
+      "slice_dropout": 1
+    },
+    "2025": {
+      "n": 9,
+      "known_answer": 8,
+      "slice_dropout": 6
+    },
+    "2026": {
+      "n": 19,
+      "known_answer": 15,
+      "slice_dropout": 13
+    }
+  },
+  "fisher_primary": {
+    "c2_vs_c1_known_answer": {
+      "a": "24/32",
+      "a_k": 24,
+      "a_n": 32,
+      "a_pct": 75,
+      "b": "53/98",
+      "b_k": 53,
+      "b_n": 98,
+      "b_pct": 54,
+      "diff_pp": 21,
+      "odds_ratio": 2.53,
+      "or_str": "2.53",
+      "or_ci95": [
+        0.98,
+        7.18
+      ],
+      "or_ci95_str": "0.98–7.18",
+      "p": 0.0403946308421278,
+      "p_str": "0.040",
+      "q_bh": 0.10502604018953227,
+      "q_str": "0.11",
+      "p_holm": 0.3635516775791502,
+      "holm_str": "0.36",
+      "q_bh_all": 0.13633187909218134,
+      "q_all_str": "0.14",
+      "p_holm_all": 0.807892616842556,
+      "holm_all_str": "0.81"
+    },
+    "c2_vs_c1_preprint": {
+      "a": "17/32",
+      "a_k": 17,
+      "a_n": 32,
+      "a_pct": 53,
+      "b": "21/98",
+      "b_k": 21,
+      "b_n": 98,
+      "b_pct": 21,
+      "diff_pp": 32,
+      "odds_ratio": 4.102,
+      "or_str": "4.10",
+      "or_ci95": [
+        1.63,
+        10.52
+      ],
+      "or_ci95_str": "1.63–10.52",
+      "p": 0.00136857257860136,
+      "p_str": "0.0014",
+      "q_bh": 0.00444786088045442,
+      "q_str": "0.0044",
+      "p_holm": 0.013685725786013599,
+      "holm_str": "0.014",
+      "q_bh_all": 0.007390291924447344,
+      "q_all_str": "0.0074",
+      "p_holm_all": 0.03147716930783128,
+      "holm_all_str": "0.031"
+    },
+    "pooled_2026_vs_pre_known_answer": {
+      "a": "42/63",
+      "a_k": 42,
+      "a_n": 63,
+      "a_pct": 67,
+      "b": "35/67",
+      "b_k": 35,
+      "b_n": 67,
+      "b_pct": 52,
+      "diff_pp": 15,
+      "odds_ratio": 1.82,
+      "or_str": "1.82",
+      "or_ci95": [
+        0.85,
+        3.96
+      ],
+      "or_ci95_str": "0.85–3.96",
+      "p": 0.10988844267735104,
+      "p_str": "0.11",
+      "q_bh": 0.23809162580092724,
+      "q_str": "0.24",
+      "p_holm": 0.8791075414188083,
+      "holm_str": "0.88",
+      "q_bh_all": 0.26972617748077077,
+      "q_all_str": "0.27",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00"
+    },
+    "c1_2026_vs_pre_known_answer": {
+      "a": "27/44",
+      "a_k": 27,
+      "a_n": 44,
+      "a_pct": 61,
+      "b": "26/54",
+      "b_k": 26,
+      "b_n": 54,
+      "b_pct": 48,
+      "diff_pp": 13,
+      "odds_ratio": 1.701,
+      "or_str": "1.70",
+      "or_ci95": [
+        0.71,
+        4.16
+      ],
+      "or_ci95_str": "0.71–4.16",
+      "p": 0.224697814167994,
+      "p_str": "0.22",
+      "q_bh": 0.39824130681344877,
+      "q_str": "0.40",
+      "p_holm": 1.0,
+      "holm_str": "1.00",
+      "q_bh_all": 0.46477405375269826,
+      "q_all_str": "0.46",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00"
+    },
+    "c2_2026_vs_pre_known_answer": {
+      "a": "15/19",
+      "a_k": 15,
+      "a_n": 19,
+      "a_pct": 79,
+      "b": "9/13",
+      "b_k": 9,
+      "b_n": 13,
+      "b_pct": 69,
+      "diff_pp": 10,
+      "odds_ratio": 1.64,
+      "or_str": "1.64",
+      "or_ci95": [
+        0.24,
+        11.32
+      ],
+      "or_ci95_str": "0.24–11.32",
+      "p": 0.6838264738598441,
+      "p_str": "0.68",
+      "q_bh": 0.6838264738598441,
+      "q_str": "0.68",
+      "p_holm": 1.0,
+      "holm_str": "1.00",
+      "q_bh_all": 0.7693047830923246,
+      "q_all_str": "0.77",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00"
+    },
+    "c1_2026_vs_pre_perturbation": {
+      "a": "21/44",
+      "a_k": 21,
+      "a_n": 44,
+      "a_pct": 48,
+      "b": "21/54",
+      "b_k": 21,
+      "b_n": 54,
+      "b_pct": 39,
+      "diff_pp": 9,
+      "odds_ratio": 1.429,
+      "or_str": "1.43",
+      "or_ci95": [
+        0.59,
+        3.47
+      ],
+      "or_ci95_str": "0.59–3.47",
+      "p": 0.4167734773192915,
+      "p_str": "0.42",
+      "q_bh": 0.4515046004292324,
+      "q_str": "0.45",
+      "p_holm": 1.0,
+      "holm_str": "1.00",
+      "q_bh_all": 0.5358516136962319,
+      "q_all_str": "0.54",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00"
+    },
+    "c1_2026_vs_pre_designed_rel": {
+      "a": "6/44",
+      "a_k": 6,
+      "a_n": 44,
+      "a_pct": 14,
+      "b": "4/54",
+      "b_k": 4,
+      "b_n": 54,
+      "b_pct": 7,
+      "diff_pp": 7,
+      "odds_ratio": 1.96,
+      "or_str": "1.96",
+      "or_ci95": [
+        0.43,
+        10.13
+      ],
+      "or_ci95_str": "0.43–10.13",
+      "p": 0.33697341345753357,
+      "p_str": "0.34",
+      "q_bh": 0.39824130681344877,
+      "q_str": "0.40",
+      "p_holm": 1.0,
+      "holm_str": "1.00",
+      "q_bh_all": 0.4788569559659687,
+      "q_all_str": "0.48",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00"
+    },
+    "c1_dlpfc_annot": {
+      "a": "37/38",
+      "a_k": 37,
+      "a_n": 38,
+      "a_pct": 97,
+      "b": "23/60",
+      "b_k": 23,
+      "b_n": 60,
+      "b_pct": 38,
+      "diff_pp": 59,
+      "odds_ratio": 57.281,
+      "or_str": "57.28",
+      "or_ci95": [
+        8.48,
+        2476.91
+      ],
+      "or_ci95_str": "8.48–2476.91",
+      "p": 4.768709552675894e-10,
+      "p_str": "< 0.0001",
+      "q_bh": 6.1993224184786615e-09,
+      "q_str": "< 0.0001",
+      "p_holm": 6.1993224184786615e-09,
+      "holm_str": "< 0.0001",
+      "q_bh_all": 1.2875515792224913e-08,
+      "q_all_str": "< 0.0001",
+      "p_holm_all": 1.2875515792224913e-08,
+      "holm_all_str": "< 0.0001"
+    },
+    "c1_dlpfc_annot_only": {
+      "a": "19/38",
+      "a_k": 19,
+      "a_n": 38,
+      "a_pct": 50,
+      "b": "10/60",
+      "b_k": 10,
+      "b_n": 60,
+      "b_pct": 17,
+      "diff_pp": 33,
+      "odds_ratio": 4.907,
+      "or_str": "4.91",
+      "or_ci95": [
+        1.8,
+        14.2
+      ],
+      "or_ci95_str": "1.80–14.20",
+      "p": 0.0006259136046634816,
+      "p_str": "0.0006",
+      "q_bh": 0.002712292286875087,
+      "q_str": "0.0027",
+      "p_holm": 0.006885049651298297,
+      "holm_str": "0.0069",
+      "q_bh_all": 0.004224916831478501,
+      "q_all_str": "0.0042",
+      "p_holm_all": 0.015021926511923557,
+      "holm_all_str": "0.015"
+    },
+    "c1_dlpfc_known_answer": {
+      "a": "18/38",
+      "a_k": 18,
+      "a_n": 38,
+      "a_pct": 47,
+      "b": "35/60",
+      "b_k": 35,
+      "b_n": 60,
+      "b_pct": 58,
+      "diff_pp": -11,
+      "odds_ratio": 0.646,
+      "or_str": "0.65",
+      "or_ci95": [
+        0.26,
+        1.58
+      ],
+      "or_ci95_str": "0.26–1.58",
+      "p": 0.3064427280784442,
+      "p_str": "0.31",
+      "q_bh": 0.39824130681344877,
+      "q_str": "0.40",
+      "p_holm": 1.0,
+      "holm_str": "1.00",
+      "q_bh_all": 0.46477405375269826,
+      "q_all_str": "0.46",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00"
+    },
+    "c1_dlpfc_perturbation": {
+      "a": "19/38",
+      "a_k": 19,
+      "a_n": 38,
+      "a_pct": 50,
+      "b": "23/60",
+      "b_k": 23,
+      "b_n": 60,
+      "b_pct": 38,
+      "diff_pp": 12,
+      "odds_ratio": 1.601,
+      "or_str": "1.60",
+      "or_ci95": [
+        0.65,
+        3.96
+      ],
+      "or_ci95_str": "0.65–3.96",
+      "p": 0.29811568273093125,
+      "p_str": "0.30",
+      "q_bh": 0.39824130681344877,
+      "q_str": "0.40",
+      "p_holm": 1.0,
+      "holm_str": "1.00",
+      "q_bh_all": 0.46477405375269826,
+      "q_all_str": "0.46",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00"
+    },
+    "pr_vs_pp_nocode": {
+      "a": "4/92",
+      "a_k": 4,
+      "a_n": 92,
+      "a_pct": 4,
+      "b": "11/38",
+      "b_k": 11,
+      "b_n": 38,
+      "b_pct": 29,
+      "diff_pp": -25,
+      "odds_ratio": 0.114,
+      "or_str": "0.11",
+      "or_ci95": [
+        0.02,
+        0.42
+      ],
+      "or_ci95_str": "0.02–0.42",
+      "p": 0.0002203794575910687,
+      "p_str": "0.0002",
+      "q_bh": 0.0014324664743419464,
+      "q_str": "0.0014",
+      "p_holm": 0.0026445534910928244,
+      "holm_str": "0.0026",
+      "q_bh_all": 0.0019834151183196185,
+      "q_all_str": "0.0020",
+      "p_holm_all": 0.005509486439776718,
+      "holm_all_str": "0.0055"
+    },
+    "pr_vs_pp_pkg": {
+      "a": "26/92",
+      "a_k": 26,
+      "a_n": 92,
+      "a_pct": 28,
+      "b": "7/38",
+      "b_k": 7,
+      "b_n": 38,
+      "b_pct": 18,
+      "diff_pp": 10,
+      "odds_ratio": 1.738,
+      "or_str": "1.74",
+      "or_ci95": [
+        0.64,
+        5.27
+      ],
+      "or_ci95_str": "0.64–5.27",
+      "p": 0.27555118003444695,
+      "p_str": "0.28",
+      "q_bh": 0.39824130681344877,
+      "q_str": "0.40",
+      "p_holm": 1.0,
+      "holm_str": "1.00",
+      "q_bh_all": 0.46477405375269826,
+      "q_all_str": "0.46",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00"
+    }
+  },
+  "fisher_sensitivity": {
+    "pr_c2_vs_c1_known_answer": {
+      "a": "8/15",
+      "a_k": 8,
+      "a_n": 15,
+      "a_pct": 53,
+      "b": "40/77",
+      "b_k": 40,
+      "b_n": 77,
+      "b_pct": 52,
+      "diff_pp": 1,
+      "odds_ratio": 1.057,
+      "or_str": "1.06",
+      "or_ci95": [
+        0.3,
+        3.79
+      ],
+      "or_ci95_str": "0.30–3.79",
+      "p": 1.0,
+      "p_str": "1.00",
+      "q_bh_all": 1.0,
+      "q_all_str": "1.00",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 1.0,
+      "q_str": "1.00",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "pr_pooled_2026_vs_pre_known_answer": {
+      "a": "22/38",
+      "a_k": 22,
+      "a_n": 38,
+      "a_pct": 58,
+      "b": "26/54",
+      "b_k": 26,
+      "b_n": 54,
+      "b_pct": 48,
+      "diff_pp": 10,
+      "odds_ratio": 1.474,
+      "or_str": "1.47",
+      "or_ci95": [
+        0.59,
+        3.73
+      ],
+      "or_ci95_str": "0.59–3.73",
+      "p": 0.4012999259234536,
+      "p_str": "0.40",
+      "q_bh_all": 0.5358516136962319,
+      "q_all_str": "0.54",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 0.5358516136962319,
+      "q_str": "0.54",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "pr_c1_2026_vs_pre_known_answer": {
+      "a": "17/30",
+      "a_k": 17,
+      "a_n": 30,
+      "a_pct": 57,
+      "b": "23/47",
+      "b_k": 23,
+      "b_n": 47,
+      "b_pct": 49,
+      "diff_pp": 8,
+      "odds_ratio": 1.359,
+      "or_str": "1.36",
+      "or_ci95": [
+        0.49,
+        3.8
+      ],
+      "or_ci95_str": "0.49–3.80",
+      "p": 0.6406455501568032,
+      "p_str": "0.64",
+      "q_bh_all": 0.7552172291098083,
+      "q_all_str": "0.76",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 0.7552172291098083,
+      "q_str": "0.76",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "pr_c1_2026_vs_pre_perturbation": {
+      "a": "13/30",
+      "a_k": 13,
+      "a_n": 30,
+      "a_pct": 43,
+      "b": "20/47",
+      "b_k": 20,
+      "b_n": 47,
+      "b_pct": 43,
+      "diff_pp": 0,
+      "odds_ratio": 1.032,
+      "or_str": "1.03",
+      "or_ci95": [
+        0.37,
+        2.87
+      ],
+      "or_ci95_str": "0.37–2.87",
+      "p": 1.0,
+      "p_str": "1.00",
+      "q_bh_all": 1.0,
+      "q_all_str": "1.00",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 1.0,
+      "q_str": "1.00",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "pr_c1_2026_vs_pre_designed_rel": {
+      "a": "3/30",
+      "a_k": 3,
+      "a_n": 30,
+      "a_pct": 10,
+      "b": "4/47",
+      "b_k": 4,
+      "b_n": 47,
+      "b_pct": 9,
+      "diff_pp": 1,
+      "odds_ratio": 1.192,
+      "or_str": "1.19",
+      "or_ci95": [
+        0.16,
+        7.65
+      ],
+      "or_ci95_str": "0.16–7.65",
+      "p": 1.0,
+      "p_str": "1.00",
+      "q_bh_all": 1.0,
+      "q_all_str": "1.00",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 1.0,
+      "q_str": "1.00",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "pr_c1_dlpfc_annot": {
+      "a": "33/34",
+      "a_k": 33,
+      "a_n": 34,
+      "a_pct": 97,
+      "b": "17/43",
+      "b_k": 17,
+      "b_n": 43,
+      "b_pct": 40,
+      "diff_pp": 57,
+      "odds_ratio": 47.998,
+      "or_str": "48.00",
+      "or_ci95": [
+        6.75,
+        2129.72
+      ],
+      "or_ci95_str": "6.75–2129.72",
+      "p": 3.707088384271722e-08,
+      "p_str": "< 0.0001",
+      "q_bh_all": 5.004569318766825e-07,
+      "q_all_str": "< 0.0001",
+      "p_holm_all": 9.638429799106478e-07,
+      "holm_all_str": "< 0.0001",
+      "q_bh": 5.004569318766825e-07,
+      "q_str": "< 0.0001",
+      "p_holm": 9.638429799106478e-07,
+      "holm_str": "< 0.0001"
+    },
+    "pr_c1_dlpfc_annot_only": {
+      "a": "18/34",
+      "a_k": 18,
+      "a_n": 34,
+      "a_pct": 53,
+      "b": "8/43",
+      "b_k": 8,
+      "b_n": 43,
+      "b_pct": 19,
+      "diff_pp": 34,
+      "odds_ratio": 4.81,
+      "or_str": "4.81",
+      "or_ci95": [
+        1.6,
+        15.74
+      ],
+      "or_ci95_str": "1.60–15.74",
+      "p": 0.003173792459855479,
+      "p_str": "0.0032",
+      "q_bh_all": 0.01224177091658542,
+      "q_all_str": "0.012",
+      "p_holm_all": 0.06664964165696506,
+      "holm_all_str": "0.067",
+      "q_bh": 0.01224177091658542,
+      "q_str": "0.012",
+      "p_holm": 0.06664964165696506,
+      "holm_str": "0.067"
+    },
+    "pr_c1_dlpfc_known_answer": {
+      "a": "15/34",
+      "a_k": 15,
+      "a_n": 34,
+      "a_pct": 44,
+      "b": "25/43",
+      "b_k": 25,
+      "b_n": 43,
+      "b_pct": 58,
+      "diff_pp": -14,
+      "odds_ratio": 0.573,
+      "or_str": "0.57",
+      "or_ci95": [
+        0.21,
+        1.55
+      ],
+      "or_ci95_str": "0.21–1.55",
+      "p": 0.2563377032343665,
+      "p_str": "0.26",
+      "q_bh_all": 0.46477405375269826,
+      "q_all_str": "0.46",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 0.46477405375269826,
+      "q_str": "0.46",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "pr_c1_dlpfc_perturbation": {
+      "a": "16/34",
+      "a_k": 16,
+      "a_n": 34,
+      "a_pct": 47,
+      "b": "17/43",
+      "b_k": 17,
+      "b_n": 43,
+      "b_pct": 40,
+      "diff_pp": 7,
+      "odds_ratio": 1.354,
+      "or_str": "1.35",
+      "or_ci95": [
+        0.5,
+        3.72
+      ],
+      "or_ci95_str": "0.50–3.72",
+      "p": 0.6433331951676144,
+      "p_str": "0.64",
+      "q_bh_all": 0.7552172291098083,
+      "q_all_str": "0.76",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 0.7552172291098083,
+      "q_str": "0.76",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "first_online_pooled_2026_vs_pre_known_answer": {
+      "a": "40/61",
+      "a_k": 40,
+      "a_n": 61,
+      "a_pct": 66,
+      "b": "37/69",
+      "b_k": 37,
+      "b_n": 69,
+      "b_pct": 54,
+      "diff_pp": 12,
+      "odds_ratio": 1.641,
+      "or_str": "1.64",
+      "or_ci95": [
+        0.77,
+        3.57
+      ],
+      "or_ci95_str": "0.77–3.57",
+      "p": 0.21101489032718823,
+      "p_str": "0.21",
+      "q_bh_all": 0.46477405375269826,
+      "q_all_str": "0.46",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 0.46477405375269826,
+      "q_str": "0.46",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "first_online_c1_2026_vs_pre_known_answer": {
+      "a": "26/43",
+      "a_k": 26,
+      "a_n": 43,
+      "a_pct": 60,
+      "b": "27/55",
+      "b_k": 27,
+      "b_n": 55,
+      "b_pct": 49,
+      "diff_pp": 11,
+      "odds_ratio": 1.579,
+      "or_str": "1.58",
+      "or_ci95": [
+        0.66,
+        3.86
+      ],
+      "or_ci95_str": "0.66–3.86",
+      "p": 0.3098493691684655,
+      "p_str": "0.31",
+      "q_bh_all": 0.46477405375269826,
+      "q_all_str": "0.46",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 0.46477405375269826,
+      "q_str": "0.46",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "no_infra_c2_vs_c1_known_answer": {
+      "a": "24/32",
+      "a_k": 24,
+      "a_n": 32,
+      "a_pct": 75,
+      "b": "53/96",
+      "b_k": 53,
+      "b_n": 96,
+      "b_pct": 55,
+      "diff_pp": 20,
+      "odds_ratio": 2.418,
+      "or_str": "2.42",
+      "or_ci95": [
+        0.93,
+        6.88
+      ],
+      "or_ci95_str": "0.93–6.88",
+      "p": 0.060825701585571726,
+      "p_str": "0.061",
+      "q_bh_all": 0.1824771047567152,
+      "q_all_str": "0.18",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 0.1824771047567152,
+      "q_str": "0.18",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "no_preprint_coded_c2_vs_c1_known_answer": {
+      "a": "21/28",
+      "a_k": 21,
+      "a_n": 28,
+      "a_pct": 75,
+      "b": "50/90",
+      "b_k": 50,
+      "b_n": 90,
+      "b_pct": 56,
+      "diff_pp": 19,
+      "odds_ratio": 2.383,
+      "or_str": "2.38",
+      "or_ci95": [
+        0.87,
+        7.33
+      ],
+      "or_ci95_str": "0.87–7.33",
+      "p": 0.07927896455834545,
+      "p_str": "0.079",
+      "q_bh_all": 0.21405320430753272,
+      "q_all_str": "0.21",
+      "p_holm_all": 1.0,
+      "holm_all_str": "1.00",
+      "q_bh": 0.21405320430753272,
+      "q_str": "0.21",
+      "p_holm": 1.0,
+      "holm_str": "1.00"
+    },
+    "no_preprint_coded_c1_dlpfc_annot_only": {
+      "a": "17/35",
+      "a_k": 17,
+      "a_n": 35,
+      "a_pct": 49,
+      "b": "9/55",
+      "b_k": 9,
+      "b_n": 55,
+      "b_pct": 16,
+      "diff_pp": 33,
+      "odds_ratio": 4.733,
+      "or_str": "4.73",
+      "or_ci95": [
+        1.65,
+        14.51
+      ],
+      "or_ci95_str": "1.65–14.51",
+      "p": 0.001691534998110245,
+      "p_str": "0.0017",
+      "q_bh_all": 0.007611907491496103,
+      "q_all_str": "0.0076",
+      "p_holm_all": 0.03721376995842539,
+      "holm_all_str": "0.037",
+      "q_bh": 0.007611907491496103,
+      "q_str": "0.0076",
+      "p_holm": 0.03721376995842539,
+      "holm_str": "0.037"
+    }
+  },
+  "n_fisher_primary": 13,
+  "n_fisher_total": 27,
+  "period_change_known_answer": {
+    "pooled": {
+      "2026": "42/63",
+      "2026_pct": 67,
+      "pre2026": "35/67",
+      "pre2026_pct": 52,
+      "diff_pp": 15,
+      "odds_ratio": 1.83,
+      "or_ci95_str": "0.85–3.96",
+      "fisher_p": 0.10988844267735104,
+      "fisher_p_str": "0.11"
+    },
+    "cohort_I": {
+      "2026": "27/44",
+      "2026_pct": 61,
+      "pre2026": "26/54",
+      "pre2026_pct": 48,
+      "diff_pp": 13,
+      "odds_ratio": 1.71,
+      "or_ci95_str": "0.71–4.16",
+      "fisher_p": 0.224697814167994,
+      "fisher_p_str": "0.22"
+    },
+    "cohort_II": {
+      "2026": "15/19",
+      "2026_pct": 79,
+      "pre2026": "9/13",
+      "pre2026_pct": 69,
+      "diff_pp": 10,
+      "odds_ratio": 1.67,
+      "or_ci95_str": "0.24–11.32",
+      "fisher_p": 0.6838264738598441,
+      "fisher_p_str": "0.68"
+    },
+    "cmh_cohort_adjusted": {
+      "common_odds_ratio": 1.7,
+      "ci95": [
+        0.83,
+        3.51
+      ],
+      "ci95_str": "0.83–3.51",
+      "p": 0.15086434251473801,
+      "p_str": "0.15",
+      "p_cc": 0.2095371118833954,
+      "p_cc_str": "0.21",
+      "breslow_day_homogeneity_p": 0.9775536711848649,
+      "breslow_day_p_str": "0.98"
+    },
+    "composition_shift": {
+      "cohort_II_share_pre2026_pct": 19,
+      "cohort_II_share_2026_pct": 30,
+      "attributable_pp": 2.3
+    }
+  },
+  "sensitivity_first_online_period": {
+    "pooled": {
+      "2026": "40/61",
+      "2026_pct": 66,
+      "pre2026": "37/69",
+      "pre2026_pct": 54,
+      "diff_pp": 12,
+      "odds_ratio": 1.65,
+      "or_ci95_str": "0.77–3.57",
+      "fisher_p": 0.21101489032718823,
+      "fisher_p_str": "0.21"
+    },
+    "cohort_I": {
+      "2026": "26/43",
+      "2026_pct": 60,
+      "pre2026": "27/55",
+      "pre2026_pct": 49,
+      "diff_pp": 11,
+      "odds_ratio": 1.59,
+      "or_ci95_str": "0.66–3.86",
+      "fisher_p": 0.3098493691684655,
+      "fisher_p_str": "0.31"
+    },
+    "cohort_II": {
+      "2026": "14/18",
+      "2026_pct": 78,
+      "pre2026": "10/14",
+      "pre2026_pct": 71,
+      "diff_pp": 7,
+      "odds_ratio": 1.4,
+      "or_ci95_str": "0.20–9.46",
+      "fisher_p": 0.7034927697441601,
+      "fisher_p_str": "0.70"
+    },
+    "cmh_cohort_adjusted": {
+      "common_odds_ratio": 1.55,
+      "ci95": [
+        0.75,
+        3.18
+      ],
+      "ci95_str": "0.75–3.18",
+      "p": 0.2385245168663236,
+      "p_str": "0.24",
+      "p_cc": 0.31873449187464453,
+      "p_cc_str": "0.32",
+      "breslow_day_homogeneity_p": 0.8917844008462035,
+      "breslow_day_p_str": "0.89"
+    },
+    "composition_shift": {
+      "cohort_II_share_pre2026_pct": 20,
+      "cohort_II_share_2026_pct": 30,
+      "attributable_pp": 2.1
+    }
+  },
+  "sensitivity_peer_reviewed_period": {
+    "pooled": {
+      "2026": "22/38",
+      "2026_pct": 58,
+      "pre2026": "26/54",
+      "pre2026_pct": 48,
+      "diff_pp": 10,
+      "odds_ratio": 1.48,
+      "or_ci95_str": "0.59–3.73",
+      "fisher_p": 0.4012999259234536,
+      "fisher_p_str": "0.40"
+    },
+    "cohort_I": {
+      "2026": "17/30",
+      "2026_pct": 57,
+      "pre2026": "23/47",
+      "pre2026_pct": 49,
+      "diff_pp": 8,
+      "odds_ratio": 1.36,
+      "or_ci95_str": "0.49–3.80",
+      "fisher_p": 0.6406455501568032,
+      "fisher_p_str": "0.64"
+    },
+    "cohort_II": {
+      "2026": "5/8",
+      "2026_pct": 63,
+      "pre2026": "3/7",
+      "pre2026_pct": 43,
+      "diff_pp": 20,
+      "odds_ratio": 2.22,
+      "or_ci95_str": "0.19–27.61",
+      "fisher_p": 0.6192696192696192,
+      "fisher_p_str": "0.62"
+    },
+    "cmh_cohort_adjusted": {
+      "common_odds_ratio": 1.48,
+      "ci95": [
+        0.64,
+        3.43
+      ],
+      "ci95_str": "0.64–3.43",
+      "p": 0.36497365845676333,
+      "p_str": "0.36",
+      "p_cc": 0.486966687794283,
+      "p_cc_str": "0.49",
+      "breslow_day_homogeneity_p": 0.672805265712634,
+      "breslow_day_p_str": "0.67"
+    },
+    "composition_shift": {
+      "cohort_II_share_pre2026_pct": 13,
+      "cohort_II_share_2026_pct": 21,
+      "attributable_pp": -0.5
+    }
+  },
+  "sensitivity_pr_assumptions": {
+    "n_pr": 92,
+    "n_c1_pr": 77,
+    "n_c2_pr": 15,
+    "similar_structure_req": 79,
+    "similar_structure_pct": 86,
+    "needs_prealign": 33,
+    "needs_prealign_pct": 43,
+    "overlap_unstated_or_full": 41,
+    "overlap_unstated_or_full_pct": 53,
+    "designed_rel_pr": 7,
+    "designed_rel_pr_pct": 8,
+    "c1_pr_known_answer": 40,
+    "c1_pr_known_answer_pct": 52,
+    "c2_pr_known_answer": 8,
+    "c2_pr_known_answer_pct": 53
+  },
+  "sensitivity_excluding_infrastructure": {
+    "excluded_ids": [
+      "M099",
+      "M100"
+    ],
+    "excluded_names": [
+      "SpatialData",
+      "SpatialVista"
+    ],
+    "n_total": 128,
+    "n_c1": 96,
+    "c1_known_answer": "53/96",
+    "c1_known_answer_pct": 55,
+    "c1_surrogate_only": 36,
+    "c1_none_eval": 7,
+    "designed_rel": "10/128",
+    "designed_rel_pct": 8,
+    "no_rel": "112/128",
+    "no_rel_pct": 88
+  },
+  "sensitivity_preprint_coded_pr": {
+    "n": 12,
+    "methods": [
+      "M017 STAligner (2023)",
+      "M026 STIM (2025)",
+      "M038 STitch3D (2023)",
+      "M045 INST-Align (2026)",
+      "M059 DET (2026)",
+      "M060 DIME (2026)",
+      "M067 SpatialZ (2026)",
+      "M068 ST-DAI (2026)",
+      "M072 SpaTrack (2025)",
+      "M076 stVCR (2026)",
+      "M082 C2-STi (2025)",
+      "M110 STEP (2026)"
+    ],
+    "c1_n": 8,
+    "c2_n": 4,
+    "headline_all_130": {
+      "n_total": 130,
+      "n_c1": 98,
+      "n_c2": 32,
+      "c2_known_answer": {
+        "k": 24,
+        "n": 32,
+        "pct": 75,
+        "str": "24/32"
+      },
+      "c1_known_answer": {
+        "k": 53,
+        "n": 98,
+        "pct": 54,
+        "str": "53/98"
+      },
+      "c2_vs_c1_known_answer_p": "0.040",
+      "similar_structure_required": {
+        "k": 114,
+        "n": 130,
+        "pct": 88,
+        "str": "114/130"
+      },
+      "c1_needs_prealign": {
+        "k": 43,
+        "n": 98,
+        "pct": 44,
+        "str": "43/98"
+      },
+      "c1_overlap_unstated_or_full": {
+        "k": 52,
+        "n": 98,
+        "pct": 53,
+        "str": "52/98"
+      },
+      "no_reliability": {
+        "k": 114,
+        "n": 130,
+        "pct": 88,
+        "str": "114/130"
+      },
+      "designed_reliability": {
+        "k": 10,
+        "n": 130,
+        "pct": 8,
+        "str": "10/130"
+      },
+      "dlpfc": {
+        "k": 52,
+        "n": 130,
+        "pct": 40,
+        "str": "52/130"
+      },
+      "c1_dlpfc_annot_only": {
+        "a": "19/38",
+        "a_k": 19,
+        "a_n": 38,
+        "a_pct": 50,
+        "b": "10/60",
+        "b_k": 10,
+        "b_n": 60,
+        "b_pct": 17,
+        "diff_pp": 33,
+        "odds_ratio": 4.907,
+        "or_str": "4.91",
+        "or_ci95": [
+          1.8,
+          14.2
+        ],
+        "or_ci95_str": "1.80–14.20",
+        "p": 0.0006259136046634816,
+        "p_str": "0.0006"
+      }
+    },
+    "headline_excluding_preprint_coded": {
+      "n_total": 118,
+      "n_c1": 90,
+      "n_c2": 28,
+      "c2_known_answer": {
+        "k": 21,
+        "n": 28,
+        "pct": 75,
+        "str": "21/28"
+      },
+      "c1_known_answer": {
+        "k": 50,
+        "n": 90,
+        "pct": 56,
+        "str": "50/90"
+      },
+      "c2_vs_c1_known_answer_p": "0.079",
+      "similar_structure_required": {
+        "k": 104,
+        "n": 118,
+        "pct": 88,
+        "str": "104/118"
+      },
+      "c1_needs_prealign": {
+        "k": 40,
+        "n": 90,
+        "pct": 44,
+        "str": "40/90"
+      },
+      "c1_overlap_unstated_or_full": {
+        "k": 48,
+        "n": 90,
+        "pct": 53,
+        "str": "48/90"
+      },
+      "no_reliability": {
+        "k": 104,
+        "n": 118,
+        "pct": 88,
+        "str": "104/118"
+      },
+      "designed_reliability": {
+        "k": 9,
+        "n": 118,
+        "pct": 8,
+        "str": "9/118"
+      },
+      "dlpfc": {
+        "k": 48,
+        "n": 118,
+        "pct": 41,
+        "str": "48/118"
+      },
+      "c1_dlpfc_annot_only": {
+        "a": "17/35",
+        "a_k": 17,
+        "a_n": 35,
+        "a_pct": 49,
+        "b": "9/55",
+        "b_k": 9,
+        "b_n": 55,
+        "b_pct": 16,
+        "diff_pp": 33,
+        "odds_ratio": 4.733,
+        "or_str": "4.73",
+        "or_ci95": [
+          1.65,
+          14.51
+        ],
+        "or_ci95_str": "1.65–14.51",
+        "p": 0.001691534998110245,
+        "p_str": "0.0017"
+      }
+    }
+  },
+  "c2_vs_c1_known_answer_by_pub_status": {
+    "overall": {
+      "a": "24/32",
+      "a_k": 24,
+      "a_n": 32,
+      "a_pct": 75,
+      "b": "53/98",
+      "b_k": 53,
+      "b_n": 98,
+      "b_pct": 54,
+      "diff_pp": 21,
+      "odds_ratio": 2.53,
+      "or_str": "2.53",
+      "or_ci95": [
+        0.98,
+        7.18
+      ],
+      "or_ci95_str": "0.98–7.18",
+      "p": 0.0403946308421278,
+      "p_str": "0.040"
+    },
+    "jc": {
+      "a": "8/15",
+      "a_k": 8,
+      "a_n": 15,
+      "a_pct": 53,
+      "b": "40/77",
+      "b_k": 40,
+      "b_n": 77,
+      "b_pct": 52,
+      "diff_pp": 1,
+      "odds_ratio": 1.057,
+      "or_str": "1.06",
+      "or_ci95": [
+        0.3,
+        3.79
+      ],
+      "or_ci95_str": "0.30–3.79",
+      "p": 1.0,
+      "p_str": "1.00"
+    },
+    "preprint": {
+      "a": "16/17",
+      "a_k": 16,
+      "a_n": 17,
+      "a_pct": 94,
+      "b": "13/21",
+      "b_k": 13,
+      "b_n": 21,
+      "b_pct": 62,
+      "diff_pp": 32,
+      "odds_ratio": 9.33,
+      "or_str": "9.33",
+      "or_ci95": [
+        1.03,
+        463.55
+      ],
+      "or_ci95_str": "1.03–463.55",
+      "p": 0.02630536077055602,
+      "p_str": "0.026"
+    },
+    "c2_jc_subcohorts": {
+      "II-A": {
+        "k": 8,
+        "n": 8
+      },
+      "II-B": {
+        "k": 0,
+        "n": 7
+      }
+    },
+    "c2_pp_subcohorts": {
+      "II-A": {
+        "k": 15,
+        "n": 15
+      },
+      "II-B": {
+        "k": 1,
+        "n": 2
+      }
+    },
+    "preprint_reliant_total": {
+      "k": 50,
+      "n": 130,
+      "pct": 38
+    }
+  },
+  "dlpfc_evaluated_only": {
+    "c1_eval_only": {
+      "n": 89,
+      "n_dlpfc": 38,
+      "n_non_dlpfc": 51,
+      "known_answer": {
+        "a": "18/38",
+        "a_k": 18,
+        "a_n": 38,
+        "a_pct": 47,
+        "b": "35/51",
+        "b_k": 35,
+        "b_n": 51,
+        "b_pct": 69,
+        "diff_pp": -22,
+        "odds_ratio": 0.416,
+        "or_str": "0.42",
+        "or_ci95": [
+          0.16,
+          1.07
+        ],
+        "or_ci95_str": "0.16–1.07",
+        "p": 0.051751580820980386,
+        "p_str": "0.052"
+      },
+      "annot_agreement": {
+        "a": "37/38",
+        "a_k": 37,
+        "a_n": 38,
+        "a_pct": 97,
+        "b": "23/51",
+        "b_k": 23,
+        "b_n": 51,
+        "b_pct": 45,
+        "diff_pp": 52,
+        "odds_ratio": 43.369,
+        "or_str": "43.37",
+        "or_ci95": [
+          6.31,
+          1890.09
+        ],
+        "or_ci95_str": "6.31–1890.09",
+        "p": 4.0313067265126855e-08,
+        "p_str": "< 0.0001"
+      },
+      "annot_only": {
+        "a": "19/38",
+        "a_k": 19,
+        "a_n": 38,
+        "a_pct": 50,
+        "b": "10/51",
+        "b_k": 10,
+        "b_n": 51,
+        "b_pct": 20,
+        "diff_pp": 30,
+        "odds_ratio": 4.03,
+        "or_str": "4.03",
+        "or_ci95": [
+          1.46,
+          11.77
+        ],
+        "or_ci95_str": "1.46–11.77",
+        "p": 0.0031678576495748102,
+        "p_str": "0.0032"
+      },
+      "perturbation": {
+        "a": "19/38",
+        "a_k": 19,
+        "a_n": 38,
+        "a_pct": 50,
+        "b": "23/51",
+        "b_k": 23,
+        "b_n": 51,
+        "b_pct": 45,
+        "diff_pp": 5,
+        "odds_ratio": 1.215,
+        "or_str": "1.21",
+        "or_ci95": [
+          0.48,
+          3.07
+        ],
+        "or_ci95_str": "0.48–3.07",
+        "p": 0.6732197823295907,
+        "p_str": "0.67"
+      }
+    },
+    "ia_all": {
+      "n": 85,
+      "n_dlpfc": 38,
+      "n_non_dlpfc": 47,
+      "known_answer": {
+        "a": "18/38",
+        "a_k": 18,
+        "a_n": 38,
+        "a_pct": 47,
+        "b": "29/47",
+        "b_k": 29,
+        "b_n": 47,
+        "b_pct": 62,
+        "diff_pp": -15,
+        "odds_ratio": 0.563,
+        "or_str": "0.56",
+        "or_ci95": [
+          0.21,
+          1.45
+        ],
+        "or_ci95_str": "0.21–1.45",
+        "p": 0.19775046123881004,
+        "p_str": "0.20"
+      },
+      "annot_agreement": {
+        "a": "37/38",
+        "a_k": 37,
+        "a_n": 38,
+        "a_pct": 97,
+        "b": "20/47",
+        "b_k": 20,
+        "b_n": 47,
+        "b_pct": 43,
+        "diff_pp": 54,
+        "odds_ratio": 47.834,
+        "or_str": "47.83",
+        "or_ci95": [
+          6.88,
+          2098.48
+        ],
+        "or_ci95_str": "6.88–2098.48",
+        "p": 2.0559312256742303e-08,
+        "p_str": "< 0.0001"
+      },
+      "annot_only": {
+        "a": "19/38",
+        "a_k": 19,
+        "a_n": 38,
+        "a_pct": 50,
+        "b": "7/47",
+        "b_k": 7,
+        "b_n": 47,
+        "b_pct": 15,
+        "diff_pp": 35,
+        "odds_ratio": 5.586,
+        "or_str": "5.59",
+        "or_ci95": [
+          1.86,
+          18.63
+        ],
+        "or_ci95_str": "1.86–18.63",
+        "p": 0.0007692753236676481,
+        "p_str": "0.0008"
+      },
+      "perturbation": {
+        "a": "19/38",
+        "a_k": 19,
+        "a_n": 38,
+        "a_pct": 50,
+        "b": "21/47",
+        "b_k": 21,
+        "b_n": 47,
+        "b_pct": 45,
+        "diff_pp": 5,
+        "odds_ratio": 1.235,
+        "or_str": "1.23",
+        "or_ci95": [
+          0.48,
+          3.18
+        ],
+        "or_ci95_str": "0.48–3.18",
+        "p": 0.6666513839080781,
+        "p_str": "0.67"
+      }
+    },
+    "ia_eval_only": {
+      "n": 79,
+      "n_dlpfc": 38,
+      "n_non_dlpfc": 41,
+      "known_answer": {
+        "a": "18/38",
+        "a_k": 18,
+        "a_n": 38,
+        "a_pct": 47,
+        "b": "29/41",
+        "b_k": 29,
+        "b_n": 41,
+        "b_pct": 71,
+        "diff_pp": -24,
+        "odds_ratio": 0.377,
+        "or_str": "0.38",
+        "or_ci95": [
+          0.13,
+          1.03
+        ],
+        "or_ci95_str": "0.13–1.03",
+        "p": 0.041463202202615325,
+        "p_str": "0.041"
+      },
+      "annot_agreement": {
+        "a": "37/38",
+        "a_k": 37,
+        "a_n": 38,
+        "a_pct": 97,
+        "b": "20/41",
+        "b_k": 20,
+        "b_n": 41,
+        "b_pct": 49,
+        "diff_pp": 48,
+        "odds_ratio": 37.228,
+        "or_str": "37.23",
+        "or_ci95": [
+          5.24,
+          1648.61
+        ],
+        "or_ci95_str": "5.24–1648.61",
+        "p": 5.944095567255299e-07,
+        "p_str": "< 0.0001"
+      },
+      "annot_only": {
+        "a": "19/38",
+        "a_k": 19,
+        "a_n": 38,
+        "a_pct": 50,
+        "b": "7/41",
+        "b_k": 7,
+        "b_n": 41,
+        "b_pct": 17,
+        "diff_pp": 33,
+        "odds_ratio": 4.754,
+        "or_str": "4.75",
+        "or_ci95": [
+          1.57,
+          15.99
+        ],
+        "or_ci95_str": "1.57–15.99",
+        "p": 0.003598957281171672,
+        "p_str": "0.0036"
+      },
+      "perturbation": {
+        "a": "19/38",
+        "a_k": 19,
+        "a_n": 38,
+        "a_pct": 50,
+        "b": "21/41",
+        "b_k": 21,
+        "b_n": 41,
+        "b_pct": 51,
+        "diff_pp": -1,
+        "odds_ratio": 0.953,
+        "or_str": "0.95",
+        "or_ci95": [
+          0.36,
+          2.52
+        ],
+        "or_ci95_str": "0.36–2.52",
+        "p": 1.0,
+        "p_str": "1.00"
+      }
+    },
+    "c1_pr_eval_only": {
+      "n": 70,
+      "n_dlpfc": 34,
+      "n_non_dlpfc": 36,
+      "known_answer": {
+        "a": "15/34",
+        "a_k": 15,
+        "a_n": 34,
+        "a_pct": 44,
+        "b": "25/36",
+        "b_k": 25,
+        "b_n": 36,
+        "b_pct": 69,
+        "diff_pp": -25,
+        "odds_ratio": 0.353,
+        "or_str": "0.35",
+        "or_ci95": [
+          0.12,
+          1.03
+        ],
+        "or_ci95_str": "0.12–1.03",
+        "p": 0.052559508000568744,
+        "p_str": "0.053"
+      },
+      "annot_agreement": {
+        "a": "33/34",
+        "a_k": 33,
+        "a_n": 34,
+        "a_pct": 97,
+        "b": "17/36",
+        "b_k": 17,
+        "b_n": 36,
+        "b_pct": 47,
+        "diff_pp": 50,
+        "odds_ratio": 35.109,
+        "or_str": "35.11",
+        "or_ci95": [
+          4.81,
+          1577.34
+        ],
+        "or_ci95_str": "4.81–1577.34",
+        "p": 2.2721713773133063e-06,
+        "p_str": "< 0.0001"
+      },
+      "annot_only": {
+        "a": "18/34",
+        "a_k": 18,
+        "a_n": 34,
+        "a_pct": 53,
+        "b": "8/36",
+        "b_k": 8,
+        "b_n": 36,
+        "b_pct": 22,
+        "diff_pp": 31,
+        "odds_ratio": 3.856,
+        "or_str": "3.86",
+        "or_ci95": [
+          1.26,
+          12.8
+        ],
+        "or_ci95_str": "1.26–12.80",
+        "p": 0.012807228604408406,
+        "p_str": "0.013"
+      },
+      "perturbation": {
+        "a": "16/34",
+        "a_k": 16,
+        "a_n": 34,
+        "a_pct": 47,
+        "b": "17/36",
+        "b_k": 17,
+        "b_n": 36,
+        "b_pct": 47,
+        "diff_pp": 0,
+        "odds_ratio": 0.994,
+        "or_str": "0.99",
+        "or_ci95": [
+          0.35,
+          2.81
+        ],
+        "or_ci95_str": "0.35–2.81",
+        "p": 1.0,
+        "p_str": "1.00"
+      }
+    }
+  },
+  "c1_prealign_pert_overlap": {
+    "all_needs_prealign": {
+      "k": 11,
+      "n": 43,
+      "pct": 26
+    },
+    "excl_inferred": {
+      "k": 10,
+      "n": 39,
+      "pct": 26
+    },
+    "jc_only": {
+      "k": 9,
+      "n": 33,
+      "pct": 27
+    },
+    "pose_source_code_locators": {
+      "total": 30,
+      "needs_prealign": 20,
+      "insensitive": 10,
+      "line_level": 27,
+      "file_level": 3
+    }
+  },
+  "task_3d_breakdown": {
+    "total": 37,
+    "c1_ia": 5,
+    "c1_ia_designed_rel": 1,
+    "c2_total": 32,
+    "c2_designed_rel": 0,
+    "ii_a_total": 23,
+    "ii_a_supplied_frame": 13,
+    "ii_a_generates": 10,
+    "ii_a_known_answer": 23,
+    "ii_a_perturbation": 20,
+    "ii_b_total": 9,
+    "ii_b_known_answer": 1,
+    "ii_b_perturbation": 0
+  },
+  "empirical_benchmarks": {
+    "total_benchmarked": 16,
+    "total_n": 130,
+    "total_pct": 12,
+    "c1_benchmarked": 15,
+    "c1_n": 98,
+    "c1_pct": 15,
+    "c2_benchmarked": 1,
+    "c2_n": 32,
+    "c2_pct": 3,
+    "ii_a_benchmarked": 0,
+    "ii_a_n": 23,
+    "ii_a_pct": 0,
+    "by_benchmark": {
+      "SABench (2026)": 11,
+      "Yao (2026)": 15,
+      "Hu (2024)": 5,
+      "Dong (2025)": 2
+    },
+    "dong_2025_note": "2 direct methods (SPIRAL, STAligner) plus 1 hybrid wrapper (GraphST-PASTE invoking PASTE)",
+    "by_method": {
+      "M001": "SABench (2026); Yao (2026); Hu (2024)",
+      "M002": "SABench (2026); Yao (2026); Hu (2024)",
+      "M008": "Yao (2026); Dong (2025)",
+      "M017": "SABench (2026); Yao (2026); Dong (2025)",
+      "M018": "SABench (2026); Yao (2026)",
+      "M019": "SABench (2026)",
+      "M020": "SABench (2026); Yao (2026); Hu (2024)",
+      "M021": "SABench (2026); Yao (2026)",
+      "M023": "SABench (2026); Yao (2026); Hu (2024)",
+      "M027": "Yao (2026)",
+      "M028": "Yao (2026)",
+      "M032": "SABench (2026); Yao (2026)",
+      "M034": "SABench (2026); Yao (2026)",
+      "M036": "SABench (2026); Yao (2026); Hu (2024)",
+      "M038": "Yao (2026)",
+      "M089": "Yao (2026)"
+    }
+  },
+  "wilson_ci95": {
+    "c2_known_answer": {
+      "k": 24,
+      "n": 32,
+      "pct": 75,
+      "ci95": [
+        58,
+        87
+      ]
+    },
+    "c1_known_answer": {
+      "k": 53,
+      "n": 98,
+      "pct": 54,
+      "ci95": [
+        44,
+        64
+      ]
+    },
+    "c1_no_infra_known_answer": {
+      "k": 53,
+      "n": 96,
+      "pct": 55,
+      "ci95": [
+        45,
+        65
+      ]
+    },
+    "c1_pose_perturbation": {
+      "k": 42,
+      "n": 98,
+      "pct": 43,
+      "ci95": [
+        34,
+        53
+      ]
+    },
+    "c2_slice_dropout": {
+      "k": 20,
+      "n": 32,
+      "pct": 63,
+      "ci95": [
+        45,
+        77
+      ]
+    },
+    "dlpfc_130": {
+      "k": 52,
+      "n": 130,
+      "pct": 40,
+      "ci95": [
+        32,
+        49
+      ]
+    },
+    "similar_structure_130": {
+      "k": 114,
+      "n": 130,
+      "pct": 88,
+      "ci95": [
+        81,
+        92
+      ]
+    },
+    "needs_prealign_c1": {
+      "k": 43,
+      "n": 98,
+      "pct": 44,
+      "ci95": [
+        34,
+        54
+      ]
+    },
+    "needs_prealign_c1_99": {
+      "k": 43,
+      "n": 98,
+      "pct": 44,
+      "ci95": [
+        34,
+        54
+      ]
+    },
+    "overlap_unstated_or_full_c1": {
+      "k": 52,
+      "n": 98,
+      "pct": 53,
+      "ci95": [
+        43,
+        63
+      ]
+    },
+    "overlap_unstated_or_full_c1_99": {
+      "k": 52,
+      "n": 98,
+      "pct": 53,
+      "ci95": [
+        43,
+        63
+      ]
+    },
+    "designed_rel_130": {
+      "k": 10,
+      "n": 130,
+      "pct": 8,
+      "ci95": [
+        4,
+        14
+      ]
+    },
+    "no_rel_130": {
+      "k": 114,
+      "n": 130,
+      "pct": 88,
+      "ci95": [
+        81,
+        92
+      ]
+    },
+    "no_rel_no_infra_128": {
+      "k": 112,
+      "n": 128,
+      "pct": 88,
+      "ci95": [
+        81,
+        92
+      ]
+    }
+  }
+}
